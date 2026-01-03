@@ -1,0 +1,218 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+input, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+button {
+  background: purple;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+}
+
+.box {
+  padding: 20px;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.purple { background: #a855f7; }
+.green { background: #22c55e; }
+.blue { background: #3b82f6; }
+/* ===== LOGIN PAGE STYLES ===== */
+
+.login-body {
+  height: 100vh;
+  background: linear-gradient(135deg, #a855f7, #22c55e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: #ffffff;
+  padding: 30px;
+  width: 340px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.brand {
+  color: #7c3aed;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-card button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(to right, #7c3aed, #9333ea);
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  opacity: 0.9;
+}
+
+.hint {
+  font-size: 12px;
+  color: #888;
+  margin-top: 15px;
+}
+/* ===== REMINDER PAGE STYLES ===== */
+
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  color: #7c3aed;
+}
+
+.page-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+.reminder-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.reminder-card label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.reminder-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.row div {
+  flex: 1;
+}
+
+.toggle-box {
+  margin: 20px 0;
+  padding: 12px;
+  background: #f3f4f6;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #7c3aed, #9333ea);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #e5e7eb;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* Fix overlapping inputs */
+/* Fix overlapping inputs */
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* Mobile friendly */
+
+/* === FORCE FIX FOR TIME & DOSAGE OVERLAP === */
+
+.time-dosage {
+  display: flex !important;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.time-dosage .field {
+  flex: 1;
+}
+
+.time-dosage input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Mobile safe */
+@media (max-width: 600px) {
+  .time-dosage {
+    flex-direction: column;
+  }
+}

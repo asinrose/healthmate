@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Medicine Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-header">
+  <h2>💊 Add Medicine Reminder</h2>
+  <p>Set reminders so you never miss your medication</p>
+</div>
+
+<div class="reminder-card">
+
+  <label>Medicine Name</label>
+  <input type="text" placeholder="Paracetamol 500 mg">
+
+  <div class="time-dosage">
+  <div class="field">
+    <label>⏰ Time</label>
+    <input type="time">
+  </div>
+
+  <div class="field">
+    <label>💊 Dosage</label>
+    <input type="text" placeholder="1 pill">
+  </div>
+</div>
+
+
+
+  <div class="toggle-box">
+    <span>🔔 Enable Reminder</span>
+    <input type="checkbox" checked>
+  </div>
+
+  <button class="primary-btn" onclick="alert('Reminder Saved Successfully')">
+    Save Reminder
+  </button>
+
+  <button class="secondary-btn" onclick="go('home.html')">
+    ← Back to Home
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
